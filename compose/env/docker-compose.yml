@@ -1,4 +1,4 @@
-# 보너스 4. 환경 변수로 포트/모드 바꾸기 (설정과 코드의 분리)
+# 환경 변수 기반 웹 서버
 #
 # 이미지와 HTML(코드)은 그대로 두고, 아래 3개 값만 바꿔 서버 동작을 바꿉니다.
 #   WEB_PORT   : 호스트 포트          (기본 8092)
@@ -11,7 +11,7 @@
 #   docker compose up -d --build                 # 기본값으로 실행
 #   cp .env.example .env && docker compose up -d # .env 값으로 다시 실행
 
-name: mission-env
+name: preview-env
 
 services:
   web:
